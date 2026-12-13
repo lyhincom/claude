@@ -149,3 +149,4 @@ While the sentiment of your note remains true, the execution requires caution. M
 [13 Dec 2026]
 - https://github.com/github/spec-kit/tree/main, make each step independent contexts: each step owns separate md file change;
 - architecture, code style, quality standards, testing habits, documentation;
+- project level files;
