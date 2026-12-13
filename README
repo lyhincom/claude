@@ -144,3 +144,6 @@ Instead of manually typing long instructions into a chat window every time, top 
 While the sentiment of your note remains true, the execution requires caution. Modern models (like the Claude 4.8 and 5 series) are highly sensitive to long-winded prompts:
 • Signal Degradation: Writing an overly massive "mega-prompt" will quickly trigger the "Lost-in-the-Middle" effect, exhausting Claude's optimal attention budget and polluting output quality.
 • Over-Compliant Refactoring: If your prompt pushes too aggressively for "improvements" rather than specific fixes, Claude exhibits an over-compliant behavior—churning out unnecessary code refactors, adding brittle abstractions, and creating massive code churn that introduces new defects
+
+3/6 SpecKit Constitution:
+[13 Dec 2026]
