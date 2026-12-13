@@ -158,3 +158,44 @@ While the sentiment of your note remains true, the execution requires caution. M
 /speckit-tasks
 /speckit-implement
 /speckit-converge
+
+
+1. Constitution (One-Time Setup)
+
+• What it does: Establishes core project principles and foundational coding rules.
+• Example: You prompt the AI to set project rules: "Use TypeScript, follow strict ESLint rules, use Tailwind CSS for styling, and never store plaintext passwords." The AI saves this to constitution.md. (Reset chat context afterward).
+
+2. Specify
+
+• What it does: Defines what needs to be built without worrying about the code yet.
+• Example: You describe the feature: "Users need a login page with email and password fields, error messages for invalid credentials, and a 'Forgot Password' flow that sends a reset link via email." The AI saves this to spec.md. (Reset chat context afterward).
+
+3. Clarify (Optional)
+
+• What it does: Prompts the AI to ask questions to uncover missing details and prevent assumptions.
+• Example: You run the clarify command and ask the AI to generate 20+ questions. The AI asks: "How long should the password reset link stay valid? Should accounts lock after 5 failed attempts? Do we need social login (Google/GitHub)?" You answer these, and the AI updates spec.md. (Reset chat context afterward).
+
+4. Plan
+
+• What it does: Translates the specification into a technical implementation plan (how to build it).
+• Example: You tell the AI to use JWT tokens and SendGrid for emails, then run the plan command. The AI generates plan.md, detailing the database schema changes, API endpoints (/api/login, /api/reset-password), and frontend form components. (Reset chat context afterward).
+
+5. Task
+
+• What it does: Breaks the technical plan into smaller, sequential work items.
+• Example: The AI reads plan.md and outputs a checklist in tasks.md:
+	• Task 1: Create password_reset_tokens table in the database.
+	• Task 2: Build the /api/login endpoint with JWT generation.
+	• Task 3: Integrate SendGrid email template for password resets.
+	• Task 4: Build the React login and reset forms. (Reset chat context afterward).
+
+6. Implement
+
+• What it does: Executes the generated tasks step-by-step to write the actual code.
+• Example: You run the implement command. Guided by constitution.md, spec.md, plan.md, and tasks.md, the AI writes the database migration, backend API routes, and UI components. (Reset chat context afterward).
+
+7. Converge (Audit & Close Gaps) - audit implementation
+
+• What it does: Runs a read-only audit comparing your actual codebase against spec.md, plan.md, and tasks.md to catch missed requirements or edge cases. If gaps are found, it appends new tasks to tasks.md without modifying your code.
+• Example: You run /speckit-converge. The AI notices the "lock accounts after 5 failed attempts" rule from spec.md was skipped during coding and adds it under a ## Convergence section in tasks.md. You then re-run Implement and Converge in a loop until zero gaps remain, then manually test the final feature.
+
