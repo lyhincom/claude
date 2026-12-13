@@ -199,3 +199,7 @@ While the sentiment of your note remains true, the execution requires caution. M
 • What it does: Runs a read-only audit comparing your actual codebase against spec.md, plan.md, and tasks.md to catch missed requirements or edge cases. If gaps are found, it appends new tasks to tasks.md without modifying your code.
 • Example: You run /speckit-converge. The AI notices the "lock accounts after 5 failed attempts" rule from spec.md was skipped during coding and adds it under a ## Convergence section in tasks.md. You then re-run Implement and Converge in a loop until zero gaps remain, then manually test the final feature.
 
+pip install uv
+uv tool install specify-cli
+specify init my-project --integration copilot
+cd my-project
