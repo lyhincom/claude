@@ -210,6 +210,7 @@ cd my-project
 5. Brownfield proj constitution
 - /speckit-constitution establish on existing project;
 
+merge into 1 lesson:
 /speckit-specify Build a photo organizer with albums grouped by date and a tile preview of each album.
 /spetkit-clarify
 /speckit-plan Use Vite with vanilla JavaScript. Keep images local and store metadata in SQLite.
