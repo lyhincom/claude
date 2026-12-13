@@ -147,4 +147,4 @@ While the sentiment of your note remains true, the execution requires caution. M
 
 3/6 SpecKit Constitution (project principles):
 [13 Dec 2026]
-- https://github.com/github/spec-kit/tree/main, make each step independent;
+- https://github.com/github/spec-kit/tree/main, make each step independent contexts: each step owns separate md file change;
