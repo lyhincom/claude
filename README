@@ -203,3 +203,5 @@ pip install uv
 uv tool install specify-cli
 specify init my-project --integration copilot
 cd my-project
+
+3. Constitution Interactive /speckit-constitution
